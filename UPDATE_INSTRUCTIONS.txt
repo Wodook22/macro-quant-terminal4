@@ -1,0 +1,6 @@
+1. 이 ZIP을 압축 해제합니다.
+2. GitHub 저장소 Wodook22/macro-quant-terminal 에서 Add file → Upload files 를 선택합니다.
+3. 압축 해제한 app.py, requirements.txt, README.md, .gitignore, .env.example, .streamlit 폴더를 업로드합니다.
+4. Commit changes 를 누릅니다.
+5. Streamlit Cloud에서 자동 재배포를 기다리거나 Manage app → Reboot app 을 누릅니다.
+6. 실제 API Key는 Streamlit Cloud Settings → Secrets에만 넣습니다.
